@@ -73,3 +73,44 @@ alert(`You are ${age} years old!`);
 let isBoss = confirm("Are you the boss?");
 alert( isBoss ); 
 ```
+
+
+# Logical operators
+https://javascript.info/logical-operators
+
+### || (OR)
+```
+alert( 1 || 0 ); // 1 (1 is truthy)
+alert( true || 'no matter what' ); // (true is truthy)
+alert( null || 1 ); // 1 (1 is the first truthy value)
+alert( null || 0 || 1 ); // 1 (the first truthy value)
+alert( undefined || null || 0 ); // 0 (all falsy, returns the last value)
+```
+
+### && (AND)
+```
+// if the first operand is truthy,
+// AND returns the second operand:
+alert( 1 && 0 ); // 0
+alert( 1 && 5 ); // 5
+
+// if the first operand is falsy,
+// AND returns it. The second operand is ignored
+alert( null && 5 ); // null
+alert( 0 && "no matter what" ); // 0
+```
+
+### ! (NOT)
+```
+alert( !true ); // false
+alert( !0 ); // true
+```
+
+# Loops: while and for
+https://javascript.info/while-for
+
+* `while`：loopの前に条件がチェックされます
+* `do..while`：loopの後で条件がチェックされます
+* `for (;;)`：loopの前に条件がチェックされ、追加設定が利用可能です
+* `continue`：該当する条件だけskipされます
+* `break`：loopを終了させます
