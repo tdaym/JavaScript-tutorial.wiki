@@ -114,3 +114,23 @@ https://javascript.info/while-for
 * `for (;;)`：loopの前に条件がチェックされ、追加設定が利用可能です
 * `continue`：該当する条件だけskipされます
 * `break`：loopを終了させます
+
+
+# switch
+https://javascript.info/switch
+
+```
+switch(x) {
+  case 'value1':  // if (x === 'value1')
+    ...
+    [break]
+
+  case 'value2':  // if (x === 'value2')
+    ...
+    [break]
+
+  default:
+    ...
+    [break]
+}
+```
